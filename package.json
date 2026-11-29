@@ -1,0 +1,1 @@
+{"description":"SPANSMITH — a verlet-physics bridge-building sandbox. Make.fun best physics sandbox game bounty entry.","name":"spansmith","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
